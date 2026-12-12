@@ -18,9 +18,8 @@ replace-with = "vendored-sources"
 git = "https://github.com/pop-os/cosmic-mime-apps.git"
 replace-with = "vendored-sources"
 
-[source."git+https://github.com/pop-os/cosmic-protocols?rev=c0cff4d"]
+[source."git+https://github.com/pop-os/cosmic-protocols"]
 git = "https://github.com/pop-os/cosmic-protocols"
-rev = "c0cff4d"
 replace-with = "vendored-sources"
 
 [source."git+https://github.com/pop-os/cosmic-settings-daemon"]
